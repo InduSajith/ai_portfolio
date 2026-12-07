@@ -11,3 +11,7 @@ A cloud-native AI Business Operations Assistant built with the *Strands Agents S
 - *Cloud Platform:* Amazon Bedrock AgentCore, AWS IAM, AWS CloudFormation
 - *Foundation Model:* Amazon Nova Pro (eu.amazon.nova-pro-v1:0)
 - *Framework & Language:* Python 3, Strands Agents SDK, Boto3
+
+## Live Cloud Demo
+<img width="1682" height="891" alt="demo-output" src="https://github.com/user-attachments/assets/41c427bd-e538-4c43-9ac6-a6966547e834" />
+
